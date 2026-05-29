@@ -20,7 +20,8 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.rafliansyah_1602.PRG6_M5_P2_0920240031"
     },
     "web": {
       "favicon": "./assets/favicon.png"
